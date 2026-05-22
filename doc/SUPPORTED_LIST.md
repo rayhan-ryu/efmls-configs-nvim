@@ -98,6 +98,12 @@ local write_good = require('efmls-configs.linters.write_good')
 
 #### Linters
 
+`htmlhint` [https://htmlhint.com/](https://htmlhint.com/)
+
+```lua
+local htmlhint = require('efmls-configs.linters.htmlhint')
+```
+
 `markuplint` [https://markuplint.dev/](https://markuplint.dev/)
 
 ```lua
